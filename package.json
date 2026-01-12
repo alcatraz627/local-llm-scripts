@@ -1,0 +1,17 @@
+{
+  "name": "local-llm-scripts",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "tsx": "^4.21.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "dependencies": {
+    "@types/node": "^25.0.6",
+    "hono": "^4.11.3"
+  }
+}
